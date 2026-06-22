@@ -1,0 +1,22 @@
+# Backend selection. Override per-run with CLI flags where available.
+
+llm:
+  # provider: anthropic | openai
+  provider: anthropic
+  # Model id for the chosen provider.
+  #   anthropic default: claude-opus-4-8
+  #   openai example:     gpt-4o
+  model: claude-opus-4-8
+  # Upper bound on generated tokens (streamed).
+  max_tokens: 16000
+
+tts:
+  # backend: sarvam | indic_parler
+  # NOTE: TTS synthesis is stubbed in v1 — --tts writes a caption+main-path
+  # sidecar and skips audio. The interface is wired so a real backend drops in.
+  backend: sarvam
+  # Sarvam voice/speaker (backend-specific; passed through when implemented).
+  speaker: meera
+
+output:
+  dir: out
