@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "indic-voice-flow",
+  "description": "Turn a short brief into a branching voice-agent flow (Mermaid), a branch-keyed Indian-language script, an Indic-Parler-TTS voice caption, and two tonality variants.",
+  "version": "0.1.0",
+  "author": {
+    "name": "abhipuja1995"
+  },
+  "homepage": "https://github.com/abhipuja1995/lipi",
+  "repository": "https://github.com/abhipuja1995/lipi",
+  "license": "MIT",
+  "keywords": ["voice-agents", "indic", "tts", "mermaid", "conversation-design"]
+}

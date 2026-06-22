@@ -11,9 +11,10 @@ section), which approximates the CLI's FR4/FR5 checks without any code.
 
 ## How to install
 
-> `indic-voice-flow/SKILL.md` is **generated** from `prompts/generate.md` (the
-> single source of truth shared with the CLI) by `scripts/build_skill.py`. Don't
-> edit it by hand — edit the template and rebuild:
+> The skill file lives at
+> `plugins/indic-voice-flow/skills/indic-voice-flow/SKILL.md` and is **generated**
+> from `prompts/generate.md` (the single source of truth shared with the CLI) by
+> `scripts/build_skill.py`. Don't edit it by hand — edit the template and rebuild:
 >
 > ```bash
 > python scripts/build_skill.py   # regenerate SKILL.md
@@ -26,10 +27,16 @@ The generated file has two parts:
 - **YAML frontmatter** (`name`, `description`) — used only by Claude Code / Claude Skills.
 - **The body** (everything after the second `---`) — the portable instructions.
 
-### Claude Code / Claude Skills
-Drop the `indic-voice-flow/` folder into your skills directory (e.g.
-`~/.claude/skills/` or a project's `.claude/skills/`). The frontmatter is read
-automatically; invoke it by name.
+### Claude Code (plugin marketplace)
+This repo is a Claude Code marketplace (`.claude-plugin/marketplace.json`).
+Install the skill as a plugin:
+
+```
+/plugin marketplace add abhipuja1995/lipi
+/plugin install indic-voice-flow@lipi
+```
+
+Then invoke the skill by name. Update later with `/plugin marketplace update lipi`.
 
 ### Claude (Projects / claude.ai)
 Create a Project, open **Custom instructions**, and paste the **body** (skip the

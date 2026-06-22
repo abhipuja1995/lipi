@@ -19,6 +19,22 @@ A single timestamped Markdown file in `out/` containing:
 
 Optionally: an SVG of the diagram (`--render`) and a synthesized WAV (`--tts`).
 
+## Two ways to use it
+
+- **CLI** (this Python package) — full pipeline with Mermaid validation, repair,
+  rendering, and TTS. See below.
+- **Claude Code plugin** — a tool-free skill that produces the same four outputs
+  through prompting, and also works pasted into Gemini / ChatGPT. This repo is a
+  Claude Code marketplace:
+
+  ```
+  /plugin marketplace add abhipuja1995/lipi
+  /plugin install indic-voice-flow@lipi
+  ```
+
+  See [skill/README.md](skill/README.md) for details and the
+  Claude / Gemini / ChatGPT instructions.
+
 ## Install
 
 ```bash

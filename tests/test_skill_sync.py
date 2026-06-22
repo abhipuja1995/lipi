@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "scripts" / "build_skill.py"
-SKILL = ROOT / "skill" / "indic-voice-flow" / "SKILL.md"
+SKILL = ROOT / "plugins" / "indic-voice-flow" / "skills" / "indic-voice-flow" / "SKILL.md"
 
 
 def _load_builder():

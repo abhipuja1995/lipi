@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "lipi",
+  "owner": {
+    "name": "abhipuja1995"
+  },
+  "metadata": {
+    "description": "Lipi — tools for designing Indian-language voice agents."
+  },
+  "plugins": [
+    {
+      "name": "indic-voice-flow",
+      "source": "./plugins/indic-voice-flow",
+      "description": "Turn a short brief into a branching voice-agent flow (Mermaid), a branch-keyed Indian-language script, an Indic-Parler-TTS voice caption, and two tonality variants.",
+      "version": "0.1.0",
+      "author": {
+        "name": "abhipuja1995"
+      },
+      "category": "conversation-design",
+      "tags": ["voice-agents", "indic", "tts", "mermaid"]
+    }
+  ]
+}

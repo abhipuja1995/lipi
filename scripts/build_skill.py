@@ -19,7 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "prompts" / "generate.md"
 HEADER = ROOT / "skill" / "header.tmpl.md"
-OUT = ROOT / "skill" / "indic-voice-flow" / "SKILL.md"
+# The skill ships inside the plugin so `lipi` works as a Claude Code marketplace.
+OUT = ROOT / "plugins" / "indic-voice-flow" / "skills" / "indic-voice-flow" / "SKILL.md"
 
 BANNER = (
     "<!-- GENERATED FILE — do not edit by hand. "
